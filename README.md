@@ -18,7 +18,16 @@ Automatic medical image segmentation, as a prerequisite for clinical quantitativ
 * OCTA-500
   Webpage: https://ieee-dataport.org/open-access/octa-500
 
-  
-
 ## Code
 Coming soon!
+
+## Citation
+```bash
+@article{zeng2026exploring,
+  title={Exploring the Connection between Uncertainty and Tissue Boundaries in Medical Image Segmentation},
+  author={Zeng, Na and Lin, Qiao and Wang, Xingyue and Liu, Jiang and Garibaldi, Jonathan M},
+  journal={IEEE Transactions on Medical Imaging},
+  year={2026},
+  publisher={IEEE}
+}
+```
