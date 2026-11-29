@@ -19,7 +19,7 @@ Automatic medical image segmentation, as a prerequisite for clinical quantitativ
   Webpage: https://ieee-dataport.org/open-access/octa-500
 
 ## Code
-Coming soon!
+The implementation of the proposed EUGB loss please see EUGBLoss.py.
 
 ## Citation
 ```bash
